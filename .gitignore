@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Credentials, secrets, and personal config
+.env
+.env.*
+!.env.example
+config/credentials*.env
+!config/credentials.env.example
+config/students*.json
+!config/students.example.json
+
+# Auth sessions, service account keys, and browser profiles
+auth/
+
+# Runtime state, screenshots, logs, data, and debug dumps
+screenshots/
+state/
+logs/
+data/
+testsprite_tests/
+chrome_processes*.txt

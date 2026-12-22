@@ -1,0 +1,11 @@
+{
+  "students": [
+    {
+      "id": "student_001",
+      "name": "ישראל ישראלי",
+      "grade": "ה",
+      "webtop_profile_url": "https://webtop.smartschool.co.il/Student_Card/11"
+    }
+  ]
+}
+
